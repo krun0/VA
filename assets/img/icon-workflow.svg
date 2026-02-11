@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="workflow">
+      <rect x="8" y="8" width="48" height="48" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.10)"/>
+      <path d="M18 18h10v10H18z M36 18h10v10H36z M18 36h10v10H18z M36 36h10v10H36z M28 23h8 M23 28v8 M41 28v8 M28 41h8" fill="none" stroke="#008899" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
